@@ -1,0 +1,40 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.full {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.blue {
+  width: 50px;
+  height: 50px;
+  animation: move-up 1s linear infinite alternate 0s;
+
+}
+.red {
+  width: 50px;
+  height: 50px;
+  animation: move-up 1s linear infinite alternate 0.2s;
+}
+.yellow {
+  width: 50px;
+  height: 50px;
+  animation: move-up 1s linear infinite alternate 0.4s;
+}
+.green {
+  width: 50px;
+  height: 50px;
+  animation: move-up 1s linear infinite alternate 0.6s;
+}
+@keyframes move-up {
+  0% {
+  }
+  100% {
+    transform: translatey(-30px);
+  }
+}
